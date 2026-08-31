@@ -1,0 +1,353 @@
+2026-08-12 16:16:45,955 INFO __main__: Starting agent with goal: open google and search for youtubwe
+2026-08-12 16:16:46,000 INFO browser_controller: Launching browser (headful)
+2026-08-12 16:17:14,445 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:17:14,447 INFO browser_controller: Navigating to https://www.google.com
+2026-08-12 16:17:37,105 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:17:49,724 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:18:01,733 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:19:04,967 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:19:04,971 INFO tools.type_tool: Typing 'YouTube' into 'Search' (selector=textarea[name="q"])
+2026-08-12 16:19:04,972 INFO browser_controller: Filling selector textarea[name="q"] with text: YouTube
+2026-08-12 16:19:05,275 INFO tools.type_tool: Detected Google search box — pressing Enter to submit search
+2026-08-12 16:19:05,275 INFO browser_controller: Pressing key: Enter
+2026-08-12 16:19:05,551 INFO browser_controller: Pressing key: Enter
+2026-08-12 16:19:49,516 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:20:57,073 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:22:24,515 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:22:24,517 INFO tools.click_tool: Executing click on element id=1 text=Why did this happen? selector=text=Why did this happen?
+2026-08-12 16:22:24,517 INFO browser_controller: Clicking selector: text=Why did this happen?
+2026-08-12 16:23:54,630 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:23:55,740 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:25:49,864 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:25:49,865 INFO tools.click_tool: Executing click on element id=3 text=Learn more selector=text=Learn more
+2026-08-12 16:25:49,866 INFO browser_controller: Clicking selector: text=Learn more
+2026-08-12 16:27:14,094 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 16:27:14,095 INFO browser_controller: Closing browser
+2026-08-12 17:22:16,264 INFO __main__: Starting agent with goal: open google and search for youtube
+2026-08-12 17:22:16,304 INFO browser_controller: Launching browser with persistent profile (headful)
+2026-08-12 17:22:39,961 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:22:39,962 INFO browser_controller: Navigating to https://www.google.com
+2026-08-12 17:22:59,523 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:23:09,296 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:23:18,895 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:24:10,245 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:24:10,246 INFO tools.type_tool: Typing 'YouTube' into 'Search' (selector=textarea[name="q"])
+2026-08-12 17:24:10,246 INFO browser_controller: Filling selector textarea[name="q"] with text: YouTube
+2026-08-12 17:24:18,612 INFO tools.type_tool: Detected Google search box — pressing Enter to submit search
+2026-08-12 17:24:18,613 INFO browser_controller: Pressing key: Enter
+2026-08-12 17:24:19,107 INFO browser_controller: Pressing key: Enter
+2026-08-12 17:24:46,536 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:25:33,660 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:26:42,115 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:26:42,117 INFO tools.click_tool: Executing click on element id=1 text=Why did this happen? selector=text=Why did this happen?
+2026-08-12 17:26:42,117 INFO browser_controller: Clicking selector: text=Why did this happen?
+2026-08-12 17:27:38,130 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:27:38,909 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:28:54,623 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:28:54,624 INFO tools.click_tool: Executing click on element id=3 text=Learn more selector=text=Learn more
+2026-08-12 17:28:54,625 INFO browser_controller: Clicking selector: text=Learn more
+2026-08-12 17:30:18,089 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:30:18,090 INFO browser_controller: Closing browser
+2026-08-12 17:34:29,550 INFO __main__: Starting agent with goal: open google and search for youtube
+2026-08-12 17:34:29,590 INFO browser_controller: Launching browser with persistent profile (headful)
+2026-08-12 17:34:41,092 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:34:41,093 INFO browser_controller: Navigating to https://www.google.com
+2026-08-12 17:34:50,894 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:34:52,125 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:35:01,902 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:35:09,987 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:35:09,988 INFO tools.type_tool: Typing 'YouTube' into 'Search' (selector=textarea[name="q"])
+2026-08-12 17:35:09,988 INFO browser_controller: Filling selector textarea[name="q"] with text: YouTube
+2026-08-12 17:35:12,142 INFO tools.type_tool: Detected Google search box — pressing Enter to submit search
+2026-08-12 17:35:12,143 INFO browser_controller: Pressing key: Enter
+2026-08-12 17:35:12,655 INFO browser_controller: Pressing key: Enter
+2026-08-12 17:37:04,725 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:37:05,685 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:38:55,060 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:38:55,061 INFO tools.click_tool: Executing click on element id=1 text=Why did this happen? selector=text=Why did this happen?
+2026-08-12 17:38:55,062 INFO browser_controller: Clicking selector: text=Why did this happen?
+2026-08-12 17:40:50,766 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:40:51,552 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:43:37,793 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:43:37,794 INFO tools.click_tool: Executing click on element id=3 text=Learn more selector=text=Learn more
+2026-08-12 17:43:37,794 INFO browser_controller: Clicking selector: text=Learn more
+2026-08-12 17:46:28,583 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:46:28,585 INFO browser_controller: Closing browser
+2026-08-12 17:46:46,740 INFO __main__: Starting agent with goal: open google and search for youtube
+2026-08-12 17:46:46,776 INFO browser_controller: Launching browser with persistent profile (headful)
+2026-08-12 17:46:50,752 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:46:50,753 INFO navigation_planner: NavigationPlanner: mapping Google -> Bing for goal/url
+2026-08-12 17:46:50,753 INFO browser_controller: Navigating to https://www.bing.com
+2026-08-12 17:47:00,516 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:47:25,510 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:47:50,385 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:49:37,220 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:49:37,222 INFO tools.click_tool: Executing click on element id=163 text=8 Dislikes selector=button[aria-label="8 Dislikes"]
+2026-08-12 17:49:37,223 INFO browser_controller: Clicking selector: button[aria-label="8 Dislikes"]
+2026-08-12 17:50:37,482 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:51:55,307 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:53:24,285 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:53:24,287 INFO tools.click_tool: Executing click on element id=436 text=See more selector=button[aria-label="See more"]
+2026-08-12 17:53:24,287 INFO browser_controller: Clicking selector: button[aria-label="See more"]
+2026-08-12 17:55:09,232 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:56:36,097 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:57:59,441 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:57:59,442 INFO tools.click_tool: Executing click on element id=419 text=699 Likes selector=button[aria-label="699 Likes"]
+2026-08-12 17:57:59,442 INFO browser_controller: Clicking selector: button[aria-label="699 Likes"]
+2026-08-12 17:59:38,883 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 17:59:38,884 INFO browser_controller: Closing browser
+2026-08-12 18:35:18,025 INFO __main__: Starting agent with goal: open bing and search for youtube
+2026-08-12 18:35:18,066 INFO browser_controller: Launching browser with persistent profile (headful)
+2026-08-12 18:35:43,212 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 18:35:43,214 INFO browser_controller: Navigating to https://www.bing.com
+2026-08-12 18:36:05,840 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 18:36:31,888 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 18:36:56,967 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 18:38:33,272 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 18:38:33,274 INFO tools.type_tool: Typing 'YouTube' into 'Enter your search here - Search suggestions will show as you type' (selector=textarea[name="q"])
+2026-08-12 18:38:33,274 INFO browser_controller: Filling selector textarea[name="q"] with text: YouTube
+2026-08-12 18:38:35,306 INFO tools.type_tool: Detected Google search box — pressing Enter to submit search
+2026-08-12 18:38:35,306 INFO browser_controller: Pressing key: Enter
+2026-08-12 18:38:35,828 INFO browser_controller: Pressing key: Enter
+2026-08-12 18:39:05,890 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 18:39:09,592 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 18:41:23,619 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 18:41:23,620 INFO tools.type_tool: Typing 'YouTube' into 'Enter your search here - Search suggestions will show as you type' (selector=input[name="q"])
+2026-08-12 18:41:23,621 INFO browser_controller: Filling selector input[name="q"] with text: YouTube
+2026-08-12 18:41:25,762 INFO tools.type_tool: Detected Google search box — pressing Enter to submit search
+2026-08-12 18:41:25,763 INFO browser_controller: Pressing key: Enter
+2026-08-12 18:41:26,287 INFO browser_controller: Pressing key: Enter
+2026-08-12 18:42:24,669 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 18:42:26,410 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 18:55:17,961 INFO __main__: Starting agent with goal: open bing and search for youtube
+2026-08-12 18:55:17,999 INFO browser_controller: Launching browser with persistent profile (headful)
+2026-08-12 18:55:41,806 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 18:55:41,808 INFO browser_controller: Navigating to https://www.bing.com
+2026-08-12 18:56:03,580 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 18:56:24,960 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 18:56:46,741 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 18:58:25,368 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 18:58:25,370 INFO tools.type_tool: Typing 'YouTube' into 'Enter your search here - Search suggestions will show as you type' (selector=textarea[name="q"])
+2026-08-12 18:58:25,370 INFO browser_controller: Filling selector textarea[name="q"] with text: YouTube
+2026-08-12 18:58:27,282 INFO tools.type_tool: Detected search box or search engine page — pressing Enter to submit search
+2026-08-12 18:58:27,283 INFO browser_controller: Pressing key: Enter
+2026-08-12 18:58:33,434 INFO browser_controller: Closing browser
+2026-08-12 18:58:58,348 INFO __main__: Starting agent with goal: open bing and search for youtube
+2026-08-12 18:58:58,385 INFO browser_controller: Launching browser with persistent profile (headful)
+2026-08-12 18:59:03,036 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 18:59:03,037 INFO browser_controller: Navigating to https://www.bing.com
+2026-08-12 18:59:14,571 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 18:59:26,152 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 18:59:37,535 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 19:01:11,267 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 19:01:11,268 INFO tools.type_tool: Typing 'YouTube' into 'Enter your search here - Search suggestions will show as you type' (selector=textarea[name="q"])
+2026-08-12 19:01:11,269 INFO browser_controller: Filling selector textarea[name="q"] with text: YouTube
+2026-08-12 19:01:12,873 INFO tools.type_tool: Detected search box or search engine page — pressing Enter to submit search
+2026-08-12 19:01:12,874 INFO browser_controller: Pressing key: Enter
+2026-08-12 19:01:14,454 INFO tools.type_tool: Clicking first search result using selector: li.b_algo h2 a
+2026-08-12 19:01:14,454 INFO browser_controller: Clicking selector: li.b_algo h2 a
+2026-08-12 19:01:18,543 INFO browser_controller: Closing browser
+2026-08-12 19:08:05,711 INFO __main__: Starting agent with goal: open chatgpt and ask it about an ai agent
+2026-08-12 19:08:05,749 INFO browser_controller: Launching browser with persistent profile (headful)
+2026-08-12 19:08:31,002 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 19:08:31,004 INFO browser_controller: Navigating to https://chat.openai.com
+2026-08-12 19:08:54,506 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 19:09:06,291 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 19:09:50,837 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 19:09:50,839 INFO browser_controller: Navigating to https://chat.openai.com/
+2026-08-12 19:10:03,310 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 19:10:04,530 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 19:10:33,455 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 19:10:33,456 INFO browser_controller: Navigating to https://chat.openai.com/
+2026-08-12 19:10:45,909 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 19:10:47,255 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 19:11:15,589 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 19:11:15,590 INFO browser_controller: Navigating to https://chat.openai.com/
+2026-08-12 19:11:28,619 INFO httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-08-12 19:11:47,586 INFO browser_controller: Launching browser with persistent profile (headful)
+2026-08-12 19:11:48,383 ERROR __main__: Error while running follow-up instruction: BrowserType.launch_persistent_context: Opening in existing browser session. This usually means that the profile is already in use by another instance of Chromium.
+Call log:
+  - <launching> C:\Users\maheedhar.k\AppData\Local\ms-playwright\chromium-1234\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,Translate,AutoDeElevate,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --disable-dev-shm-usage --user-data-dir=C:\Users\maheedhar.k\Desktop\local-browser-agent\playwright_user_data --remote-debugging-pipe about:blank
+  - <launched> pid=6884
+  - [pid=6884][out] Opening in existing browser session.
+  - [pid=6884] <gracefully close start>
+  - [pid=6884] <kill>
+  - [pid=6884] <will force kill>
+  - [pid=6884] taskkill stderr: ERROR: The process "6884" not found.
+  - [pid=6884] <process did exit: exitCode=0, signal=null>
+  - [pid=6884] starting temporary directories cleanup
+  - [pid=6884] finished temporary directories cleanup
+  - [pid=6884] <gracefully close end>
+Traceback (most recent call last):
+  File "C:\Users\maheedhar.k\Desktop\local-browser-agent\main.py", line 75, in main
+    await agent.run(keep_browser_open=True)
+  File "C:\Users\maheedhar.k\Desktop\local-browser-agent\agent.py", line 192, in run
+    await self.browser.launch_browser()
+  File "C:\Users\maheedhar.k\Desktop\local-browser-agent\browser_controller.py", line 38, in launch_browser
+    self.context = await self.playwright.chromium.launch_persistent_context(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\maheedhar.k\Desktop\local-browser-agent\.venv\Lib\site-packages\playwright\async_api\_generated.py", line 17030, in launch_persistent_context
+    await self._impl_obj.launch_persistent_context(
+    ...<51 lines>...
+    )
+  File "C:\Users\maheedhar.k\Desktop\local-browser-agent\.venv\Lib\site-packages\playwright\_impl\_browser_type.py", line 165, in launch_persistent_context
+    result = await self._channel.send_return_as_dict(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "launchPersistentContext", TimeoutSettings.launch_timeout, params
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\maheedhar.k\Desktop\local-browser-agent\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 103, in send_return_as_dict
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\maheedhar.k\Desktop\local-browser-agent\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: BrowserType.launch_persistent_context: Opening in existing browser session. This usually means that the profile is already in use by another instance of Chromium.
+Call log:
+  - <launching> C:\Users\maheedhar.k\AppData\Local\ms-playwright\chromium-1234\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,Translate,AutoDeElevate,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --disable-blink-features=AutomationControlled --no-sandbox --disable-dev-shm-usage --user-data-dir=C:\Users\maheedhar.k\Desktop\local-browser-agent\playwright_user_data --remote-debugging-pipe about:blank
+  - <launched> pid=6884
+  - [pid=6884][out] Opening in existing browser session.
+  - [pid=6884] <gracefully close start>
+  - [pid=6884] <kill>
+  - [pid=6884] <will force kill>
+  - [pid=6884] taskkill stderr: ERROR: The process "6884" not found.
+  - [pid=6884] <process did exit: exitCode=0, signal=null>
+  - [pid=6884] starting temporary directories cleanup
+  - [pid=6884] finished temporary directories cleanup
+  - [pid=6884] <gracefully close end>
+
+2026-08-12 19:12:09,093 INFO browser_controller: Closing browser
+2026-08-12 22:16:47,973 INFO __main__: Starting agent with goal: open bing and search for youtube
+2026-08-12 22:16:47,974 INFO browser_controller: Launching browser with persistent profile (headful)
+2026-08-12 22:24:20,210 INFO __main__: Starting agent with goal: open chatgpt and ask chatgpt about amritsar
+2026-08-12 22:24:20,211 INFO browser_controller: Launching browser with persistent profile (headful)
+2026-08-12 22:32:40,632 INFO __main__: Starting agent with goal: open chatgpt and ask chatgpt about amritsar
+2026-08-12 22:32:40,633 INFO browser_controller: Launching browser with persistent profile (headful)
+2026-08-12 22:32:41,768 INFO browser_controller: Navigating to https://www.chatgpt.com
+2026-08-12 22:33:21,914 INFO browser_controller: Closing browser
+2026-08-12 22:37:13,006 INFO __main__: Starting agent with goal: open chatgpt and ask chatgpt about amritsar
+2026-08-12 22:37:13,007 INFO browser_controller: Launching browser with persistent profile (headful)
+2026-08-12 22:37:14,081 INFO browser_controller: Navigating to https://chat.openai.com
+2026-08-12 22:37:17,126 INFO tools.click_tool: Executing click on element id=5 text=What can you do? selector=button[aria-label="What can you do?"]
+2026-08-12 22:37:17,126 INFO browser_controller: Clicking selector: button[aria-label="What can you do?"]
+2026-08-12 22:37:19,292 INFO tools.click_tool: Executing click on element id=7 text=What can you do? selector=text=What can you do?
+2026-08-12 22:37:19,292 INFO browser_controller: Clicking selector: text=What can you do?
+2026-08-12 22:37:51,331 INFO tools.click_tool: Executing click on element id=7 text=What can you do? selector=text=What can you do?
+2026-08-12 22:37:51,332 INFO browser_controller: Clicking selector: text=What can you do?
+2026-08-14 10:02:05,667 INFO __main__: Starting agent with goal: open chatgpt and ask chatgpt about amritsar
+2026-08-14 10:02:05,668 INFO browser_controller: Launching browser with persistent profile (headful)
+2026-08-14 10:02:07,575 INFO browser_controller: Navigating to https://chat.openai.com
+2026-08-14 10:02:12,775 INFO tools.type_tool: Typing 'Tell me about Amritsar' into 'Chat with ChatGPT' (selector=textarea[name="prompt"])
+2026-08-14 10:02:12,775 INFO browser_controller: Filling selector textarea[name="prompt"] with text: Tell me about Amritsar
+2026-08-14 10:02:18,898 INFO tools.click_tool: Executing click on element id=4 text=Send message selector=button[aria-label="Send message"]
+2026-08-14 10:02:18,899 INFO browser_controller: Clicking selector: button[aria-label="Send message"]
+2026-08-14 10:02:34,542 INFO browser_controller: Navigating to https://www.wikipedia.org
+2026-08-14 10:02:41,816 INFO browser_controller: Navigating to https://www.bing.com/
+2026-08-14 10:03:23,346 ERROR __main__: Error while running follow-up instruction: 
+Groq API returned an error.
+
+Status Code: 413
+Response: {'error': {'message': 'Request too large for model `llama-3.1-8b-instant` in organization `org_01kttt5awbe4rrdzd3mj85r9xa` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requested 10514, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+Traceback (most recent call last):
+  File "C:\Users\maheedhar.k\Desktop\local-browser-agent\main.py", line 75, in main
+    await agent.run(keep_browser_open=True)
+  File "C:\Users\maheedhar.k\Desktop\local-browser-agent\agent.py", line 367, in run
+    action = await self.planner.plan(
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\maheedhar.k\Desktop\local-browser-agent\planner.py", line 505, in plan
+    output = self.llm.generate(
+        prompt
+    )
+  File "C:\Users\maheedhar.k\Desktop\local-browser-agent\llm\ollama_client.py", line 159, in generate
+    raise RuntimeError(
+    ...<5 lines>...
+    )
+RuntimeError: 
+Groq API returned an error.
+
+Status Code: 413
+Response: {'error': {'message': 'Request too large for model `llama-3.1-8b-instant` in organization `org_01kttt5awbe4rrdzd3mj85r9xa` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Requested 10514, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+2026-08-14 10:03:41,745 INFO browser_controller: Closing browser
+2026-08-14 10:09:12,577 INFO __main__: Starting agent with goal: Open chatgpt and ask follow up questions regarding bank loan process
+2026-08-14 10:09:12,579 INFO browser_controller: Launching browser with persistent profile (headful)
+2026-08-14 10:09:14,748 INFO browser_controller: Navigating to https://chat.openai.com
+2026-08-14 10:09:19,771 INFO tools.type_tool: Typing 'the bank loan process' into 'Chat with ChatGPT' (selector=textarea[name="prompt"])
+2026-08-14 10:09:19,772 INFO browser_controller: Filling selector textarea[name="prompt"] with text: the bank loan process
+2026-08-14 10:09:25,190 INFO tools.click_tool: Executing click on element id=4 text=Send message selector=button[aria-label="Send message"]
+2026-08-14 10:09:25,190 INFO browser_controller: Clicking selector: button[aria-label="Send message"]
+2026-08-14 10:10:08,444 INFO browser_controller: Navigating to https://www.chatgpt.com
+2026-08-14 10:10:12,432 INFO tools.click_tool: Executing click on element id=4 text=Send message selector=button[aria-label="Send message"]
+2026-08-14 10:10:12,433 INFO browser_controller: Clicking selector: button[aria-label="Send message"]
+2026-08-14 10:10:16,332 INFO tools.click_tool: Executing click on element id=4 text=Send message selector=button[aria-label="Send message"]
+2026-08-14 10:10:16,333 INFO browser_controller: Clicking selector: button[aria-label="Send message"]
+2026-08-14 10:10:24,283 ERROR __main__: Error while running follow-up instruction: 
+Groq API returned an error.
+
+Status Code: 429
+Response: {'error': {'message': 'Rate limit reached for model `llama-3.1-8b-instant` in organization `org_01kttt5awbe4rrdzd3mj85r9xa` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 5327, Requested 1782. Please try again in 11.09s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+Traceback (most recent call last):
+  File "C:\Users\maheedhar.k\Desktop\local-browser-agent\main.py", line 75, in main
+    await agent.run(keep_browser_open=True)
+  File "C:\Users\maheedhar.k\Desktop\local-browser-agent\agent.py", line 367, in run
+    action = await self.planner.plan(
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\maheedhar.k\Desktop\local-browser-agent\planner.py", line 505, in plan
+    output = self.llm.generate(
+        prompt
+    )
+  File "C:\Users\maheedhar.k\Desktop\local-browser-agent\llm\ollama_client.py", line 159, in generate
+    raise RuntimeError(
+    ...<5 lines>...
+    )
+RuntimeError: 
+Groq API returned an error.
+
+Status Code: 429
+Response: {'error': {'message': 'Rate limit reached for model `llama-3.1-8b-instant` in organization `org_01kttt5awbe4rrdzd3mj85r9xa` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 5327, Requested 1782. Please try again in 11.09s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+2026-08-14 10:10:29,952 INFO browser_controller: Closing browser
+2026-08-27 10:34:53,269 INFO __main__: Starting agent with goal: open bing and search for giraffee
+2026-08-27 10:38:16,471 INFO __main__: Starting agent with goal: open bing and search for tiger
+2026-08-27 10:39:12,109 INFO __main__: Starting agent with goal: open bing and search for lion
+2026-08-27 10:39:12,111 INFO browser_controller: Launching browser with persistent profile (headful)
+2026-08-27 10:45:06,904 INFO __main__: Starting agent with goal: open bing and search for lion
+2026-08-27 10:45:06,906 INFO browser_controller: Launching browser with persistent profile (headful)
+2026-08-27 10:45:08,151 INFO browser_controller: Navigating to https://www.bing.com
+2026-08-27 10:54:27,434 INFO __main__: Starting agent with goal: open bing and search for lion
+2026-08-27 10:54:27,435 INFO browser_controller: Launching browser with persistent profile (headful)
+2026-08-27 10:54:28,846 INFO browser_controller: Navigating to https://www.bing.com
+2026-08-27 10:55:03,977 INFO tools.type_tool: Typing 'lion' into 'Enter your search here - Search suggestions will show as you type' (selector=textarea[name="q"])
+2026-08-27 10:55:03,977 INFO browser_controller: Filling selector textarea[name="q"] with text: lion
+2026-08-27 10:55:05,318 INFO tools.type_tool: Detected search box or search engine page — pressing Enter to submit search
+2026-08-27 10:55:05,318 INFO browser_controller: Pressing key: Enter
+2026-08-27 10:55:07,044 INFO tools.type_tool: Clicking first search result using selector: li.b_algo h2 a
+2026-08-27 10:55:07,044 INFO browser_controller: Clicking selector: li.b_algo h2 a
+2026-08-27 10:55:22,499 INFO browser_controller: Pressing key: Enter
+2026-08-27 10:56:17,506 INFO browser_controller: Closing browser
+2026-08-27 11:24:41,414 INFO __main__: Starting agent with goal: open bing and search for tiger
+2026-08-27 11:24:41,416 INFO browser_controller: Launching browser with persistent profile (headful)
+2026-08-27 11:24:42,697 INFO browser_controller: Navigating to https://www.bing.com
+2026-08-27 11:25:09,043 INFO tools.type_tool: Typing 'tiger' into 'Enter your search here - Search suggestions will show as you type' (selector=textarea[name="q"])
+2026-08-27 11:25:09,044 INFO browser_controller: Filling selector textarea[name="q"] with text: tiger
+2026-08-27 11:25:10,768 INFO tools.type_tool: Detected search box or search engine page — pressing Enter to submit search
+2026-08-27 11:25:10,769 INFO browser_controller: Pressing key: Enter
+2026-08-27 11:25:14,058 INFO tools.type_tool: Clicking first search result using selector: li.b_algo h2 a
+2026-08-27 11:25:14,059 INFO browser_controller: Clicking selector: li.b_algo h2 a
+2026-08-27 11:25:18,804 INFO browser_controller: Pressing key: Enter
+2026-08-27 11:25:49,352 INFO browser_controller: Closing browser
+2026-08-27 11:29:55,362 INFO __main__: Starting agent with goal: open bing and search for lion
+2026-08-27 11:29:55,363 INFO browser_controller: Launching browser with persistent profile (headful)
+2026-08-27 11:29:56,660 INFO browser_controller: Navigating to https://www.bing.com
